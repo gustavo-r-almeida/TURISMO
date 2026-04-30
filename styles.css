@@ -136,9 +136,7 @@ padding-left: 5rem;
 .about .content {
   flex: 1 1 30px;
   font-size: 1.5rem;
-  /* adiciona isso para aumentar só nessa seção */
   line-height: 1.5;
-  /* melhora a leitura */
 }
 
 .about .image {
